@@ -38,6 +38,10 @@
   border: 1px solid white;
 }
 
+.header-link.active {
+  text-decoration: underline;
+}
+
 .header .logo {
   height: 26px;
   margin-top: 1px;
@@ -112,6 +116,10 @@
   padding-right: 13px;
 }
 
+.orders-link.active {
+  text-decoration: underline;
+}
+
 .header .orders-text {
   display: block;
   font-size: 15px;
@@ -123,6 +131,10 @@
   display: flex;
   align-items: center;
   position: relative;
+}
+
+.cart-link.active {
+  text-decoration: underline;
 }
 
 .header .cart-icon {
