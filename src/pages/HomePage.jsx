@@ -3,6 +3,20 @@ import { products } from '../../starting-code/data/products.js'
 import './HomePage.css'
 
 export function HomePage() {
+    //We cannot save the fetch data in a variable as it is async
+    fetch('http://localhost:3000/api/products')
+        .then((response) => {
+            /*
+            Longer method
+            response.json().then((data) => {
+                console.log(data);
+            })
+            */
+           return response.json()
+        }).then((data) => {
+            console.log(data);
+        })
+
     return (
         <>
             <title>Ecommerce Project</title>
