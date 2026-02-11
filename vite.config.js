@@ -9,7 +9,7 @@ export default defineConfig({
       '/api': {
         target: 'http://localhost:3000'
       },
-      '/images': {
+      'images': {
         target: 'https://localhost:3000'
       }
     }

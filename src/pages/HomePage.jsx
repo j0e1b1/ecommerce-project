@@ -3,9 +3,8 @@ import { useEffect,useState } from 'react';
 import { Header } from '../components/Header.jsx';
 import './HomePage.css';
 
-export function HomePage() {
+export function HomePage({ cart }) {
     const [products, setProducts] = useState([]);
-    const [cart, setCart] = useState([]);
 
     useEffect(() => {
         axios.get('http://localhost:3000/api/products')
@@ -14,10 +13,6 @@ export function HomePage() {
         })
 
     //This also works because the frontend is proxying the request to the backend.See vite.config.js 
-    axios.get('/api/cart-items')
-        .then((response) => {
-            setCart(response.data);
-        })
     },[]);
 
     return (
