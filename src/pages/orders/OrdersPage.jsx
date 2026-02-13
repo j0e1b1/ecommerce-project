@@ -2,9 +2,9 @@ import axios from 'axios';
 import dayjs from 'dayjs';
 import { useState, useEffect, Fragment } from 'react';
 import { Link } from 'react-router'
-import { formatMoney } from '../utils/money.js';
-import { Header } from '../components/Header.jsx'
-import BuyAgainIcon from '../assets/images/icons/buy-again.png';
+import { formatMoney } from '../../utils/money.js';
+import { Header } from '../../components/Header.jsx'
+import BuyAgainIcon from '../../assets/images/icons/buy-again.png';
 import './OrdersPage.css'
 
 
